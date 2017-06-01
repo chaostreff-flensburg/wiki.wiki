@@ -1,0 +1,1 @@
+Eine Auflistung mit Infrastruktur, die wir im Space haben.
