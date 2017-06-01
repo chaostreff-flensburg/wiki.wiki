@@ -1,6 +1,4 @@
-### Verhalten und Regeln in den Räumlichkeiten
-### Installationen 
-Die Home-assistant installation erreicht ihr unter [space.local:8123](http://space.local:8123/). 
+Wir nennen unseren Vereinsraum "Space". Hier findet ihr Informationen zu unserem Verein und den Räumlichkeiten. 
 
 
 
