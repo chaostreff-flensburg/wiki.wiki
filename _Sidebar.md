@@ -1,4 +1,4 @@
 * [Home](https://github.com/chaostreff-flensburg/wiki/wiki)
 * [Space](https://github.com/chaostreff-flensburg/wiki/wiki/Space)
-* * [Infrastruktur](https://github.com/chaostreff-flensburg/wiki/wiki/Infrastruktur)
+* * [Infrastruktur und Ausstattung](https://github.com/chaostreff-flensburg/wiki/wiki/Infrastruktur)
 * * [Werkzeuge und Tool's](https://github.com/chaostreff-flensburg/wiki/wiki/Werkzeuge-und-Tool's)
